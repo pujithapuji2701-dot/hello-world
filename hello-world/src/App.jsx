@@ -3,8 +3,9 @@ import './App.css';
 function App ()
   {
     function test(){
-      alert("Hi.........!");
+      alert("Heloooooo👋!");
     }
+    
 return (
   <>
  <h1> Hello World!</h1> 
